@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema Acadêmico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Sistema Acadêmico - versão 1.0</h1>
+
+  <div id="main">
+
+    <div class="linha-cima">
+
+      <div class="caixa" id="cadastro">
+        <h2>Cadastro do Aluno</h2>
+        <table class="tabela-cadastro">
+          <tr>
+            <td>Matrícula</td>
+            <td><input type="text" id="matricula"></td>
+          </tr>
+          <tr>
+            <td>Nome</td>
+            <td><input type="text" id="nome"></td>
+          </tr>
+          <tr>
+            <td>Idade</td>
+            <td><input type="text" id="idade"></td>
+          </tr>
+          <tr>
+            <td>Nota 1</td>
+            <td><input type="text" id="nota1"></td>
+          </tr>
+          <tr>
+            <td>Nota 2</td>
+            <td><input type="text" id="nota2"></td>
+          </tr>
+        </table>
+        <div class="centro">
+          <button class="botao" id="btn-cadastrar">cadastrar</button>
+        </div>
+      </div>
+
+      <div class="caixa" id="listagem">
+        <h2>Listagem das Informações de Alunos</h2>
+        <table class="tabela-listagem">
+          <thead>
+            <tr>
+              <th>Matrícula</th>
+              <th>Nome</th>
+              <th>Idade</th>
+              <th>Nota 1</th>
+              <th>Nota 2</th>
+              <th id="media">Média</th>
+              <th id="conceito">Conceito</th>
+            </tr>
+          </thead>
+          <tbody id="corpo-tabela">
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+
+    <div class="linha-baixo">
+
+      <div class="caixa" id="buscar">
+        <h2>Buscar aluno pela matrícula</h2>
+        <div class="busca">
+          <input type="text" id="busca-matricula" placeholder="Digite a matrícula">
+          <button class="botao" id="btn-buscar">Buscar</button>
+        </div>
+        <p class="texto-msg">Mensagem de resultado da operação:</p>
+        <p class="resultado" id="msg-buscar"></p>
+        <p class="resultado" id="dados-busca"></p>
+      </div>
+
+      <div class="caixa" id="remover">
+        <h2>Remover aluno pela matrícula</h2>
+        <div class="busca">
+          <input type="text" id="remove-matricula" placeholder="Digite a matrícula">
+          <button class="botao" id="btn-remover">Remover</button>
+        </div>
+        <p class="texto-msg">Mensagem de resultado da operação:</p>
+        <p class="resultado" id="msg-remover"></p>
+      </div>
+
+      <div class="caixa" id="editar">
+        <h2>Editar notas pela matrícula</h2>
+        <div class="campo">
+          <span>Matrícula</span>
+          <input type="text" id="edita-matricula" placeholder="Digite a matrícula">
+        </div>
+        <div class="campo">
+          <span>Nota 1</span>
+          <input type="text" id="edita-nota1" placeholder="Digite a nota 1">
+        </div>
+        <div class="campo">
+          <span>Nota 2</span>
+          <input type="text" id="edita-nota2" placeholder="Digite a nota 2">
+        </div>
+        <div class="centro">
+          <button class="botao pequeno" id="btn-editar">Editar notas</button>
+        </div>
+      </div>
+
+    </div>
+    <p>
+        <a href="https://jigsaw.w3.org/css-validator/check/referer">
+            <img style="border:0;width:88px;height:31px"
+                src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+                alt="CSS válido!" />
+        </a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

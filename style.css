@@ -1,0 +1,186 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Comic Sans MS", "Segoe Print", cursive;
+  background: white;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #1f6fc5;
+  font-size: 32px;
+  font-weight: normal;
+  margin: 10px 0;
+}
+
+
+#main {
+  width: 1000px;
+  height: 600px;
+  margin: 0 auto;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.linha-cima {
+  display: flex;
+  gap: 10px;
+  height: 346px;
+}
+
+.linha-baixo {
+  display: flex;
+  gap: 10px;
+  height: 224px;
+}
+
+
+.caixa {
+  padding: 12px 14px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+}
+
+.caixa h2 {
+  font-size: 20px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+#cadastro { width: 320px; background: #e6f0e7; }
+#listagem { width: 650px; background: #e3ecf8; }
+#buscar   { width: 320px; background: #efecfb; }
+#remover  { width: 320px; background: #fdf8e1; }
+#editar   { width: 320px; background: #fdeee3; }
+
+
+input {
+  width: 100%;
+  height: 20px;
+  border: 2px solid #222;
+  background: white;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 0 6px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #b9b9c8;
+}
+
+.botao {
+  background: #4a6fe3;
+  color: white;
+  border: 1px solid #3a58b8;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 13px;
+  padding: 7px 14px;
+  cursor: pointer;
+}
+
+.pequeno {
+  font-size: 10px;
+  padding: 5px 10px;
+}
+
+.centro {
+  display: flex;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+
+.tabela-cadastro {
+  width: 100%;
+  border-collapse: collapse;
+  background: #eef3ee;
+}
+
+.tabela-cadastro td {
+  border: 1px solid #555;
+  height: 36px;
+  padding: 4px 6px;
+  font-size: 11px;
+}
+
+.tabela-cadastro td:first-child {
+  width: 70px;
+  text-align: center;
+}
+
+
+.tabela-listagem {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  table-layout: fixed;
+}
+
+.tabela-listagem th,
+.tabela-listagem td {
+  border: 1px solid #333;
+  height: 30px;
+  font-size: 9px;
+  font-weight: normal;
+  text-align: center;
+}
+
+.tabela-listagem th {
+  height: 22px;
+  background: #e4e4e4;
+}
+
+#media {
+  background: #e9b6f4;
+}
+
+#conceito {
+  background: #7fe3f0;
+}
+
+
+.busca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.busca input {
+  height: 28px;
+  font-size: 13px;
+}
+
+.texto-msg {
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.resultado {
+  font-size: 10px;
+}
+
+
+.campo {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+
+.campo span {
+  width: 52px;
+  font-size: 10px;
+}
+
+.campo input {
+  height: 24px;
+}
